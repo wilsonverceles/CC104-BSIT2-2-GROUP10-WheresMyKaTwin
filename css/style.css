@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #5145a5;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.stat-box {
+    background: #f1efff;
+    padding: 12px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.stat-box h3 {
+    font-size: 15px;
+    color: #555;
+}
+
+.stat-box p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #5145a5;
+    margin-top: 5px;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.card {
+    height: 90px;
+    background: #5145a5;
+    color: white;
+    border-radius: 12px;
+    font-size: 35px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover:not(:disabled) {
+    background: #7668d8;
+    transform: scale(1.04);
+}
+
+.card.flipped {
+    background: #e8e5ff;
+    color: #333;
+    cursor: default;
+}
+
+.card.matched {
+    background: #b9f6ca;
+    color: #245b35;
+    cursor: default;
+}
+
+#message {
+    font-weight: bold;
+    margin: 15px 0;
+    color: #5145a5;
+    min-height: 24px;
+}
+
+#restart {
+    background: #5145a5;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#restart:hover {
+    background: #382d85;
+}
+
+@media (max-width: 400px) {
+    .card {
+        height: 70px;
+        font-size: 28px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+}
